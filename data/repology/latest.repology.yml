@@ -99,6 +99,17 @@
     - mrjarviscraft+nix@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: bartib
+  visiblename: bartib
+  version: 1.1.0
+  origversion: null
+  status: newest
+  summary: Simple timetracker for the command line
+  maintainers:
+    - mrjarviscraft+nix@gmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: bartib
   visiblename: bartib
