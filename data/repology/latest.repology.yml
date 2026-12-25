@@ -121,3 +121,15 @@
     - mrjarviscraft+nix@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: vaur
+  srcname: bartib
+  binname: bartib
+  visiblename: bartib
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: newest
+  summary: A simple timetracker for the command line
+  maintainers:
+    - dinamyc@aur
+  licenses:
+    - GPL3
